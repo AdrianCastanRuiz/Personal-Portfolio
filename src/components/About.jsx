@@ -50,8 +50,9 @@ const About = () => {
     variants={fadeIn('','',0.1,1)}
     className='mt-4 text-secondary text-[17px] max-w-3xl leading-[30px]'
     >
-    Experienced Full Stack Developer with a passion for creating efficient, scalable, and user-friendly web applications. 
+    Experienced Full Stack Developer & AI Engineer with a passion for creating efficient, scalable, and user-friendly web applications. 
     Proficient in both front-end and back-end development technologies, with a strong foundation in computer science principles. 
+    Experienced in integrating AI into real products, from process automation to LLM-powered features.
     Seeking opportunities to leverage my skills and expertise in a dynamic development environment.
 
     </motion.p>

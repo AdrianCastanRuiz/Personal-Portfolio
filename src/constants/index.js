@@ -13,7 +13,9 @@ import {
   nodejs,
   mongodb,
   git,
-  figma,
+  python,
+  claude,
+  openai,
   docker,
   threejs,
   meower,
@@ -80,54 +82,79 @@ const technologies = [
   {
     name: "HTML 5",
     icon: html,
+    color: "#e44d26",
   },
   {
     name: "CSS 3",
     icon: css,
+    color: "#2196f3",
   },
   {
     name: "JavaScript",
     icon: javascript,
+    color: "#f7df1e",
   },
   {
     name: "TypeScript",
     icon: typescript,
+    color: "#3178c6",
   },
   {
     name: "React JS",
     icon: reactjs,
+    color: "#61dafb",
   },
   {
     name: "Redux Toolkit",
     icon: redux,
+    color: "#8b5cf6",
   },
   {
     name: "Tailwind CSS",
     icon: tailwind,
+    color: "#38bdf8",
   },
   {
     name: "Node JS",
     icon: nodejs,
+    color: "#68a063",
   },
   {
     name: "MongoDB",
     icon: mongodb,
+    color: "#47a248",
   },
   {
     name: "Three JS",
     icon: threejs,
+    color: "#c4b5fd",
+    invertOnDark: true,
   },
   {
     name: "git",
     icon: git,
+    color: "#f05032",
   },
   {
-    name: "figma",
-    icon: figma,
+    name: "Python",
+    icon: python,
+    color: "#ffd43b",
   },
   {
     name: "docker",
     icon: docker,
+    color: "#2496ed",
+  },
+  {
+    name: "Claude",
+    icon: claude,
+    color: "#d97757",
+  },
+  {
+    name: "OpenAI",
+    icon: openai,
+    color: "#10a37f",
+    invertOnDark: true,
   },
 ];
 

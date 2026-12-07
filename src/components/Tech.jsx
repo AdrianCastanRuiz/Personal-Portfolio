@@ -1,11 +1,11 @@
 import React, { useEffect, useState } from 'react'
-import { BallCanvas } from './canvas'
-import BallFallback from './canvas/BallFallback'
+import { BallsCanvas } from './canvas'
+import TechTile from './TechTile'
 import SectionWrapper from '../hoc/SectionWrapper'
 import { technologies } from '../constants'
 
 // Same breakpoint as the navbar (Tailwind `sm`). Below it the rotating 3D
-// balls are replaced by static images so nothing depends on WebGL on phones.
+// balls are replaced by static tiles so nothing depends on WebGL on phones.
 const MOBILE_QUERY = '(max-width: 639px)'
 
 const useIsMobile = () => {
@@ -27,23 +27,17 @@ const useIsMobile = () => {
 const Tech = () => {
   const isMobile = useIsMobile()
 
-  return (
-    <div className='flex flex-row flex-wrap justify-center gap-10'>
-      {technologies.map((technology)=> (
+  if (isMobile) {
+    return (
+      <ul className='flex flex-wrap justify-center gap-3 list-none'>
+        {technologies.map((technology, index) => (
+          <TechTile key={technology.name} index={index} {...technology} />
+        ))}
+      </ul>
+    )
+  }
 
-        <div className='w-28 h-28' key={technology.name}>
-
-          {isMobile ? (
-            <BallFallback icon={technology.icon} name={technology.name} />
-          ) : (
-            <BallCanvas icon={technology.icon} />
-          )}
-
-        </div>
-
-      ))}
-    </div>
-  )
+  return <BallsCanvas technologies={technologies} />
 }
 
 export default SectionWrapper(Tech,'')

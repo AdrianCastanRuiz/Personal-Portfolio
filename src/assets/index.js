@@ -36,6 +36,7 @@ import agreen from "./agreen.png";
 import albadoulanacer from "./albadoulanacer.jpg"
 import trekform from "./trekform.jpg"
 import trekia from "./trekia.jpg"
+import cosmeceuticalkey from "./cosmeceuticalkey.jpg"
 
 export {
   logo,
@@ -75,5 +76,6 @@ export {
   agreen,
   albadoulanacer,
   trekform,
-  trekia
+  trekia,
+  cosmeceuticalkey
 };

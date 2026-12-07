@@ -27,7 +27,8 @@ import {
   agreenlogo,
   albadoulanacer,
   trekform,
-  trekia
+  trekia,
+  cosmeceuticalkey
 } from "../assets";
 
 export const navLinks = [
@@ -198,6 +199,27 @@ const projects = [
     ],
     image: trekia,
     live_link: "https://trek-ia.com/",
+  },
+  {
+    name: "Cosmeceutical Key",
+    description:
+      "Cosmeceutical Key is the online store of a molecular cosmetics brand. It includes a product catalog organized by category (facial and body cosmeceuticals, nutricosmetics, chromotherapy), a shopping cart, a members area for professionals, a list of authorized centers, and pages about the brand's science and philosophy. I was the designer and developer of this project.",
+    tags: [
+      {
+        name: "wordpress",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "woocommerce",
+        color: "green-text-gradient",
+      },
+      {
+        name: "php",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: cosmeceuticalkey,
+    live_link: "https://cosmeceuticalkey.com/",
   },
   {
     name: "Trekform",

@@ -197,7 +197,7 @@ const projects = [
       },
     ],
     image: trekia,
-    live_link: "https://trekia-brown.vercel.app/",
+    live_link: "https://trek-ia.com/",
   },
   {
     name: "Trekform",

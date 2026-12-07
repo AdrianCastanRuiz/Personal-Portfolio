@@ -113,6 +113,7 @@ const technologies = [
     name: "Tailwind CSS",
     icon: tailwind,
     color: "#38bdf8",
+    mobileOnly: true,
   },
   {
     name: "Node JS",

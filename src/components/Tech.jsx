@@ -8,6 +8,8 @@ import { technologies } from '../constants'
 // balls are replaced by static tiles so nothing depends on WebGL on phones.
 const MOBILE_QUERY = '(max-width: 639px)'
 
+const desktopTechnologies = technologies.filter(({ mobileOnly }) => !mobileOnly)
+
 const useIsMobile = () => {
   const [isMobile, setIsMobile] = useState(
     () => window.matchMedia(MOBILE_QUERY).matches
@@ -37,7 +39,7 @@ const Tech = () => {
     )
   }
 
-  return <BallsCanvas technologies={technologies} />
+  return <BallsCanvas technologies={desktopTechnologies} />
 }
 
 export default SectionWrapper(Tech,'')

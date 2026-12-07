@@ -17,7 +17,6 @@ import {
   docker,
   threejs,
   meower,
-  gloton,
   trustify,
   kennedLogo,
   intratime,
@@ -305,29 +304,6 @@ const projects = [
     logo: github
   },
 
-  {
-    name: "Glotón",
-    description:
-      "Glotón is a home delivery platform of Spanish origin that allows users to buy, receive and instantly send any product within a city. Founded in 2024. I implemented the backend of this application.",
-    tags: [
-      {
-        name: "react",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "NodeJS",
-        color: "green-text-gradient",
-      },
-      {
-        name: "Tailwind CSS",
-        color: "pink-text-gradient",
-      },
-    ],
-    image: gloton,
-    source_code_link: "https://github.com/nds-fsd/glovo",
-    logo: github
-
-  },
    
   // {
   //   name: "Intratime",
